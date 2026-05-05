@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "Which company was co-founded by Sam Altman and is known for ChatGPT?",
+    "expected_entities": ["OpenAI"],
+    "note": "Founder + product/company identity."
+  },
+  {
+    "id": "q02",
+    "question": "Which company was founded by former OpenAI leaders Dario and Daniela Amodei?",
+    "expected_entities": ["Anthropic"],
+    "note": "Cross-company founder history."
+  },
+  {
+    "id": "q03",
+    "question": "Which AI company was acquired by Google in 2014?",
+    "expected_entities": ["DeepMind"],
+    "note": "Acquisition relation."
+  },
+  {
+    "id": "q04",
+    "question": "Mustafa Suleyman co-founded DeepMind and later co-founded which other AI company?",
+    "expected_entities": ["Inflection AI"],
+    "note": "Person bridge across companies."
+  },
+  {
+    "id": "q05",
+    "question": "Which AI startup was founded by former Google engineers Noam Shazeer and Daniel De Freitas?",
+    "expected_entities": ["Character.ai"],
+    "note": "Former Google -> company."
+  },
+  {
+    "id": "q06",
+    "question": "Aidan Gomez was a Google Brain researcher and then co-founded which company?",
+    "expected_entities": ["Cohere"],
+    "note": "Employment chain."
+  },
+  {
+    "id": "q07",
+    "question": "Which two companies in the corpus are co-founded by Elon Musk?",
+    "expected_entities": ["OpenAI", "xAI"],
+    "note": "Multi-answer with shared founder."
+  },
+  {
+    "id": "q08",
+    "question": "What company was started by former OpenAI employees and emphasizes AI safety?",
+    "expected_entities": ["Anthropic"],
+    "note": "OpenAI -> employees -> new company."
+  },
+  {
+    "id": "q09",
+    "question": "Which company links Google (as acquirer) and Mustafa Suleyman (as co-founder)?",
+    "expected_entities": ["DeepMind"],
+    "note": "Google acquisition + founder path."
+  },
+  {
+    "id": "q10",
+    "question": "Ilya Sutskever worked at Google Brain and co-founded which company?",
+    "expected_entities": ["OpenAI"],
+    "note": "Former employer relation."
+  },
+  {
+    "id": "q11",
+    "question": "Arthur Mensch, Guillaume Lample, and Timothee Lacroix co-founded which company?",
+    "expected_entities": ["Mistral AI"],
+    "note": "Founder set reasoning."
+  },
+  {
+    "id": "q12",
+    "question": "Which company is associated with founder Aravind Srinivas?",
+    "expected_entities": ["Perplexity AI"],
+    "note": "Founder lookup."
+  },
+  {
+    "id": "q13",
+    "question": "After OpenAI, Elon Musk launched which other AI company in this corpus?",
+    "expected_entities": ["xAI"],
+    "note": "Cross-company founder timeline."
+  },
+  {
+    "id": "q14",
+    "question": "Which company in this corpus combines founders Reid Hoffman and Mustafa Suleyman?",
+    "expected_entities": ["Inflection AI"],
+    "note": "Multiple founders in one node."
+  },
+  {
+    "id": "q15",
+    "question": "Dario Amodei previously worked at which company before co-founding Anthropic?",
+    "expected_entities": ["OpenAI"],
+    "note": "Backward multi-hop."
+  },
+  {
+    "id": "q16",
+    "question": "Which company is tied to Stable Diffusion and founded by Emad Mostaque?",
+    "expected_entities": ["Stability AI"],
+    "note": "Product + founder relation."
+  },
+  {
+    "id": "q17",
+    "question": "Name the company co-founded by Sam Altman, Greg Brockman, and Ilya Sutskever.",
+    "expected_entities": ["OpenAI"],
+    "note": "Triple founder intersection."
+  },
+  {
+    "id": "q18",
+    "question": "Which company in this set was founded by former Google Brain researchers including Nick Frosst?",
+    "expected_entities": ["Cohere"],
+    "note": "Former employer + founder."
+  },
+  {
+    "id": "q19",
+    "question": "Which startup was formed by former Google researchers Noam Shazeer and Daniel De Freitas to build conversational AI characters?",
+    "expected_entities": ["Character.ai"],
+    "note": "Google alumni + product focus."
+  },
+  {
+    "id": "q20",
+    "question": "AI companies co-founded by former Google employees?",
+    "expected_entities": ["Character.ai", "Mistral AI", "Perplexity AI"],
+    "note": "Core multi-hop benchmark question."
+  }
+]
